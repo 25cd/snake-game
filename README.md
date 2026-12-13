@@ -2,11 +2,13 @@
 
 一个用原生 HTML + Canvas + JavaScript 写的贪吃蛇小游戏：无框架、无依赖、单文件，打开即玩。
 
+[![Deploy to GitHub Pages](https://github.com/25cd/snake-game/actions/workflows/deploy.yml/badge.svg)](https://github.com/25cd/snake-game/actions/workflows/deploy.yml)
+
 ## 在线试玩
 
-部署在 GitHub Pages：**https://USERNAME.github.io/REPO/**
+👉 **https://25cd.github.io/snake-game/**
 
-> 首次部署后把上面的地址换成你自己的用户名和仓库名。
+![游戏画面](preview.png)
 
 ## 特性
 
